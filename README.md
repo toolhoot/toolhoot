@@ -1,16 +1,20 @@
-## Hi there 👋
+# TOOLHOOT
 
-<!--
-**toolhoot/toolhoot** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**1,000+ free online tools that run in your browser** - PDF, images, text, conversion, calculators and templates. No install, no sign-up required.
 
-Here are some ideas to get you started:
+### Why TOOLHOOT?
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **100% free** - every tool is usable without an account or a paywall.
+- - **Private by design** - files are processed locally in your browser with WebAssembly/Web Workers. No server uploads.
+  - - **No install** - works on desktop and mobile, in 7 languages.
+    - - **1,000+ tools** - merge/split/compress PDFs, edit images, convert units, calculate finances, generate QR codes and more.
+     
+      - ### Links
+     
+    - - Website: https://toolhoot.com
+      - - Directory / links page: https://toolhoot.com/links/
+       
+        - ---
+
+        Built with React + TypeScript + Vite.
+        
